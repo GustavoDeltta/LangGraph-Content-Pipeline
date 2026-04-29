@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Seguranca (NUNCA envie sua chave para o GitHub)
+.env
+
+# Artefatos do Projeto
+outputs/
+workflow_diagram.mmd
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
